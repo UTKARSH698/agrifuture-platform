@@ -20,6 +20,9 @@ data/
 .env.local
 .env.*.local
 
+# Compiled server bundle
+server.built.js
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
