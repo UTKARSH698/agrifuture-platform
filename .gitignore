@@ -23,6 +23,11 @@ data/
 # Compiled server bundle
 server.built.js
 
+# Python
+__pycache__/
+*.pyc
+ml-service/training/data/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
